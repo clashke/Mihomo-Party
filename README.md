@@ -1,6 +1,10 @@
 # Mihomo Party 下载官网客户端分享
 
-
+<br>
+<div align="center">
+  <img width="150" height="150" alt="MihomoParty" src="https://github.com/user-attachments/assets/7946b044-8bad-4545-91ec-6bf6ff5f05b2" />
+</div>
+<br>
 
 ## :memo: Mihomo Party节点资源
 
